@@ -1,27 +1,27 @@
 {
   "version": 4,
-  "assets": "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1",
+  "assets": "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1",
   "app": "kanban",
-  "global": "__sveltekit_1g61fo3",
-  "start": "_app/immutable/entry/start.DizYFi1x.js",
-  "appEntry": "_app/immutable/entry/app.C6agixzP.js",
+  "global": "__sveltekit_3p8h8a",
+  "start": "_app/immutable/entry/start.BoYn2M24.js",
+  "appEntry": "_app/immutable/entry/app.C2zdK6u4.js",
   "styles": [
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/assets/CredentialBackup.Cbt22YpI.css",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/assets/0.DDjvwRj3.css"
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/assets/0.KVuaSxhv.css"
   ],
   "scripts": [],
   "preloads": [
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/entry/start.DizYFi1x.js",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/chunks/BYNVLS_B.js",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/chunks/C2AONR4I.js",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/chunks/-UyI9lYi.js",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/entry/app.C6agixzP.js",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/chunks/GIjfsZHf.js",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/chunks/T9HBYYsV.js",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/nodes/0.fnGit2U4.js",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/chunks/XKtTY4gh.js",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/chunks/BurAD9-c.js",
-    "https://yissok.github.io/kanban-dist/releases/6022dc41b54ae52a59e43b234a0d5b83d1f162ba-52973335478-1/_app/immutable/chunks/NY5eEk71.js"
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/entry/start.BoYn2M24.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/chunks/BPvapWJd.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/chunks/CI4Ze7K2.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/chunks/-UyI9lYi.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/entry/app.C2zdK6u4.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/chunks/KqXuXwtQ.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/chunks/pX2PSWFT.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/chunks/CZ5BeVfb.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/chunks/BN_UJoes.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/nodes/0.Ot7KV1rx.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/chunks/Bb08Toem.js",
+    "https://yissok.github.io/kanban-dist/releases/a17ac061bb3f4f81b69786b19987d05dcff1d815-52984980709-1/_app/immutable/chunks/BvwE1d_7.js"
   ],
   "social": {
     "title": "Kanban",
