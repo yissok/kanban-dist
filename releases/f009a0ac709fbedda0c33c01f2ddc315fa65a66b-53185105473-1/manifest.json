@@ -1,0 +1,31 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1",
+  "app": "kanban",
+  "global": "__sveltekit_64pa9q",
+  "start": "_app/immutable/entry/start.BzU97OT1.js",
+  "appEntry": "_app/immutable/entry/app.BZewDOQD.js",
+  "styles": [
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/assets/0.CQriHG-w.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/entry/start.BzU97OT1.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/chunks/T1Cch3i6.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/chunks/Bnz3_4gn.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/chunks/-UyI9lYi.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/entry/app.BZewDOQD.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/chunks/CInPYKHv.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/chunks/DVOd-tpq.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/chunks/KBw1g9Lb.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/chunks/BObP5fDd.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/nodes/0.BYY9R_M9.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/chunks/DGx92z8n.js",
+    "https://yissok.github.io/kanban-dist/releases/f009a0ac709fbedda0c33c01f2ddc315fa65a66b-53185105473-1/_app/immutable/chunks/eyIOu2J3.js"
+  ],
+  "social": {
+    "title": "Kanban",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+}
